@@ -1,0 +1,37 @@
+[
+  {
+    "name": "weather_refresh_button",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "failure_with_cache_message",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "cache_still_shown",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "tasks_still_work",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "courses_still_work",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "days_still_work",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "home_still_shows",
+    "ok": true,
+    "detail": ""
+  }
+]

@@ -1,0 +1,27 @@
+﻿{
+  "feature": "home-wallpaper-bar (v1.3)",
+  "route": "http://127.0.0.1:8798/#/home",
+  "items": 30,
+  "hint": "共 30 个本机壁纸，点击即可切换背景",
+  "clicked": {
+    "title": "点击应用：[若叶睦]清夏 - It's MyGO!!!!!/AveMujica"
+  },
+  "savedWallpaper": {
+    "title": "[若叶睦]清夏 - It's MyGO!!!!!/AveMujica",
+    "type": "scene",
+    "projectPath": "D:\\steam\\steamapps\\workshop\\content\\431960\\3558034522",
+    "previewPath": "D:\\steam\\steamapps\\workshop\\content\\431960\\3558034522\\preview.gif"
+  },
+  "layerAfterClick": "wallpaper-layer has-wallpaper",
+  "afterReload": {
+    "activeTitle": "点击应用：[若叶睦]清夏 - It's MyGO!!!!!/AveMujica",
+    "activeText": "[若叶睦]清夏 - It's MyGO!!!!!/AveMujica 场景·仅预览 · 当前",
+    "layerClass": "wallpaper-layer has-wallpaper"
+  },
+  "defaultButton": {
+    "afterResetActiveCount": 0,
+    "layerClass": "wallpaper-layer",
+    "toast": "已恢复默认背景"
+  },
+  "dataFile": "tests/_tmp/homebar/app-data.json (isolated acceptance data)"
+}

@@ -1,0 +1,15 @@
+﻿# 本机运行数据与备份（可能包含个人数据）
+/data/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 测试临时目录与临时浏览器配置
+/tests/_tmp/
+/tests/_edge_cdp/
+
+# 本地工具
+.venv/
+node_modules/
+*.log

@@ -1,0 +1,97 @@
+[
+  {
+    "name": "app_loaded",
+    "ok": true,
+    "detail": "今日课程 · 我的首页"
+  },
+  {
+    "name": "course_add_button",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "course_modal_open",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "course_form_validation",
+    "ok": true,
+    "detail": "请填写课程名"
+  },
+  {
+    "name": "modal_escape",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "tasks_page",
+    "ok": true,
+    "detail": "任务倒计时"
+  },
+  {
+    "name": "task_modal_open",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "task_created_via_ui",
+    "ok": true,
+    "detail": "2"
+  },
+  {
+    "name": "task_delete_button",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "delete_confirm_open",
+    "ok": true,
+    "detail": "删除任务×确定删除“E2E task”吗？删除后无法恢复。取消删除"
+  },
+  {
+    "name": "delete_cancel_keeps_task",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "task_deleted_via_ui",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "settings_page",
+    "ok": true,
+    "detail": "数据与设置"
+  },
+  {
+    "name": "clear_confirm_open",
+    "ok": true,
+    "detail": "清空所有数据×将删除课程、任务、重要日子、天气缓存、壁纸与设置，并恢复为初始状态。此操作无法撤销，是否继续？取消清空所有"
+  },
+  {
+    "name": "clear_cancel_keeps_data",
+    "ok": true,
+    "detail": "1"
+  },
+  {
+    "name": "wallpaper_picker_open",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "wallpaper_loaded",
+    "ok": true,
+    "detail": "找到 29 个壁纸，点击即可应用。场景/网页壁纸在浏览器中只显示预览图。 | items=29"
+  },
+  {
+    "name": "wallpaper_picker_closed",
+    "ok": true,
+    "detail": ""
+  },
+  {
+    "name": "theme_applied",
+    "ok": true,
+    "detail": "dark"
+  }
+]

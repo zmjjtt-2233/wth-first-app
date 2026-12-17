@@ -1,0 +1,77 @@
+{
+  "result": 1,
+  "data": {
+    "curriculum": {
+      "schoolYear": "2026-2027",
+      "semester": "1",
+      "firstWeekDate": 1784995200000,
+      "maxWeek": 18,
+      "lessonTimeConfigArray": [
+        "8:00-8:50",
+        "8:50-9:40",
+        "10:00-10:50",
+        "10:50-11:40",
+        "14:00-14:50",
+        "14:50-15:40",
+        "16:00-16:50",
+        "16:50-17:40",
+        "19:00-19:50",
+        "19:50-20:40"
+      ]
+    },
+    "lessonArray": [
+      {
+        "lessonId": "L1001",
+        "name": "高等数学A",
+        "displayCourseName": "高等数学A",
+        "dayOfWeek": 1,
+        "beginNumber": 1,
+        "length": 2,
+        "location": "教三 201",
+        "teacherName": "王老师",
+        "weeks": "1-16"
+      },
+      {
+        "lessonId": "L1001",
+        "name": "高等数学A",
+        "displayCourseName": "高等数学A",
+        "dayOfWeek": 1,
+        "beginNumber": 1,
+        "length": 2,
+        "location": "教三 201",
+        "teacherName": "王老师",
+        "weeks": "1-16"
+      },
+      {
+        "lessonId": "L1002",
+        "name": "大学英语",
+        "dayOfWeek": 2,
+        "beginNumber": 3,
+        "length": 2,
+        "location": "教一 105",
+        "teacherName": "李老师",
+        "weeks": "1-16"
+      },
+      {
+        "lessonId": "L1003",
+        "name": "数据结构",
+        "dayOfWeek": 4,
+        "beginNumber": 5,
+        "length": 2,
+        "location": "实验楼 302",
+        "teacherName": "张老师",
+        "weeks": "1-16"
+      },
+      {
+        "lessonId": "L1004",
+        "name": "高等数学A",
+        "dayOfWeek": 3,
+        "beginNumber": 7,
+        "length": 2,
+        "location": "教三 201",
+        "teacherName": "王老师",
+        "weeks": "1-16"
+      }
+    ]
+  }
+}

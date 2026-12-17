@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>我的首页</title>
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <div id="wallpaper-layer" class="wallpaper-layer" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="topbar-title">我的首页</span>
+      </div>
+      <div class="topbar-clock" id="topbar-clock">正在读取时间…</div>
+    </header>
+
+    <div class="app-body">
+      <nav class="sidebar" id="sidebar" aria-label="主导航">
+        <a class="nav-item" data-route="home" href="#/home">首页总览</a>
+        <a class="nav-item" data-route="courses" href="#/courses">今日课程</a>
+        <a class="nav-item" data-route="weather" href="#/weather">天气与出行</a>
+        <a class="nav-item" data-route="tasks" href="#/tasks">任务倒计时</a>
+        <a class="nav-item" data-route="days" href="#/days">重要日子</a>
+        <a class="nav-item" data-route="settings" href="#/settings">数据与设置</a>
+        <div class="sidebar-footer">
+          <div class="sidebar-note">数据仅保存在本机</div>
+        </div>
+      </nav>
+
+      <main class="content" id="content">
+        <div id="view" class="view">
+          <div class="loading-state">正在加载…</div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">本应用需要启用 JavaScript 才能使用。</div>
+  </noscript>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
