@@ -5,6 +5,8 @@
 - 需求文档：[PRD.md](PRD.md)
 - 验收记录：[docs/ACCEPTANCE.md](docs/ACCEPTANCE.md)
 - smartcourse 导入协议说明：[docs/smartcourse-protocol.md](docs/smartcourse-protocol.md)
+- 源码导读与每个文件的逐行说明：[docs/CODE_GUIDE.md](docs/CODE_GUIDE.md)
+- 公开仓库：<https://github.com/zmjjtt-2233/wth-first-app>
 
 ## 启动
 
@@ -150,6 +152,8 @@ personal-home/
 ├─ docs/
 │  ├─ smartcourse-protocol.md
 │  ├─ ACCEPTANCE.md
+│  ├─ CODE_GUIDE.md       # 应用说明、文件作用和开发方式
+│  ├─ code-guide/         # 每个源文件的逐行中文说明
 │  └─ acceptance-shots/   # 真实浏览器截图与交互验收结果
 ├─ tests/                 # Python unittest 测试与脱敏 fixture
 ├─ PRD.md
